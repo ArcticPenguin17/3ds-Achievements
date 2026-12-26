@@ -17,12 +17,14 @@ Questions, bug reports and news: join the [Discord server](https://discord.gg/MW
 | The Legend of Zelda: Ocarina of Time 3D | USA, Europe, Japan | 97 (690 points) | [LiamTrader43](https://github.com/LiamTrader43), from the [RetroAchievements set](https://retroachievements.org/game/10113) |
 | Mario Kart 7 | USA, Europe, Japan (version 1.2) | 105 (814 points) | [LiamTrader43](https://github.com/LiamTrader43) |
 | New Super Mario Bros. 2 | USA, Europe, Japan (also the Gold and Special Editions) | 90 (643 points) | [LiamTrader43](https://github.com/LiamTrader43) |
+| Paper Mario: Sticker Star | USA | 120 (850 points) | [ArcticPenguin17](https://github.com/ArcticPenguin17) |
 
 A game's regions and editions share one achievement list and your progress, and every achievement has its own picture.
 
 - **Ocarina of Time 3D:** a port of the RetroAchievements set for the N64 original. Many of its conditions were tested with recordings and simulated play rather than a full playthrough, so some may need fixes.
 - **Mario Kart 7:** every cup in every class including Mirror, three-star rankings, characters and kart parts, coin totals, all 32 Expert Staff Ghosts, Balloon Battle and Coin Runners won on every battle course, and challenges in races like winning without spinning out, without picking up an item, or from 8th place on the final lap. It needs the game's free 1.2 update: on an older version the start banner says so and achievements stay off. They're also off while the CTGP-7 plugin runs, since it keeps its own save.
 - **New Super Mario Bros. 2:** every Koopaling, Bowser and Dry Bowser, also without getting hurt; each world's Star Coins (Moon Coins in World Star), exits including the secret ones, and Goal Pole tops; towers without a hit and Ghost Houses as Mini Mario; coin goals and time trials on chosen courses; every Rainbow Course; coin totals up to 1,000,000; and extras like beating Bowser as Mini Mario, wearing a Gold Block, or smashing through a Goal Pole as Mega Mario.
+- **Paper Mario: Sticker Star:** every boss, Kamek and Bowser Jr., also without getting hurt; each world's comet pieces and blocks; all 35 Secret Doors, 16 HP-Up Hearts and 160 museum stickers and Things; Luigi hiding in Worlds 1 to 5; fighting for the Traveling Toad instead of paying; side quests like searching every trash pile; all eight Super Flags; and challenges like beating Bowser with 25 max HP or less, or recovering the Royal Stickers in reverse order.
 
 ## Installation
 
@@ -171,17 +173,17 @@ What the store sells is listed in `achievements/store/items.txt`, next to the bu
 
 **Fonts:** [Inter](https://rsms.me/inter/), Copyright 2016 The Inter Project Authors (SIL Open Font License 1.1, see [assets/fonts/OFL.txt](assets/fonts/OFL.txt)): the Modern theme, in the app and in games, and the share image. The 3DS theme uses the console's own system font, read from the 3DS, in the app and in games; none of it comes with the app.
 
-**Achievements:** the Ocarina of Time 3D names, descriptions and points come from the community's [RetroAchievements set](https://retroachievements.org/game/10113). The conditions were rewritten for the 3DS version. The Mario Kart 7 set was made for this project, with RetroAchievements' Mario Kart Wii set as inspiration, and so was the New Super Mario Bros. 2 set, inspired by RetroAchievements' New Super Mario Bros. and New Super Mario Bros. Wii sets.
+**Achievements:** the Ocarina of Time 3D names, descriptions and points come from the community's [RetroAchievements set](https://retroachievements.org/game/10113). The conditions were rewritten for the 3DS version. The Mario Kart 7 set was made for this project, with RetroAchievements' Mario Kart Wii set as inspiration, and so was the New Super Mario Bros. 2 set, inspired by RetroAchievements' New Super Mario Bros. and New Super Mario Bros. Wii sets. The Paper Mario: Sticker Star set was made for this project by [ArcticPenguin17](https://github.com/ArcticPenguin17).
 
-**Research:** [zeldaret/oot](https://github.com/zeldaret/oot), the OoT3D Randomizer project, and [OcarinaCTRComposer](https://github.com/samaBR85/OcarinaCTRComposer) for Ocarina of Time 3D; for Mario Kart 7, the CTGP-7 project's published source, [mk7re](https://github.com/mk7re/MK7-Memory)'s memory maps and scripts, the save editors by marcrobledo, CyberYoshi64 and hax0kartik, and SFC-hacker's Mario Kart 7 Plugin Deluxe; for New Super Mario Bros. 2, KDb's RAM notes and Action Replay codes ([N3DS-Cheat-Codes](https://github.com/KimDebroye/N3DS-Cheat-Codes)), the [CTRPF AR cheat database](https://github.com/iSharingan/CTRPF-AR-CHEAT-CODES), [BigRedEditor](https://github.com/ExplosBlue/BigRedEditor)'s save layout, and the [Super Mario Wiki](https://www.mariowiki.com/).
+**Research:** [zeldaret/oot](https://github.com/zeldaret/oot), the OoT3D Randomizer project, and [OcarinaCTRComposer](https://github.com/samaBR85/OcarinaCTRComposer) for Ocarina of Time 3D; for Mario Kart 7, the CTGP-7 project's published source, [mk7re](https://github.com/mk7re/MK7-Memory)'s memory maps and scripts, the save editors by marcrobledo, CyberYoshi64 and hax0kartik, and SFC-hacker's Mario Kart 7 Plugin Deluxe; for New Super Mario Bros. 2, KDb's RAM notes and Action Replay codes ([N3DS-Cheat-Codes](https://github.com/KimDebroye/N3DS-Cheat-Codes)), the [CTRPF AR cheat database](https://github.com/iSharingan/CTRPF-AR-CHEAT-CODES), [BigRedEditor](https://github.com/ExplosBlue/BigRedEditor)'s save layout, and the [Super Mario Wiki](https://www.mariowiki.com/); for Paper Mario: Sticker Star, yellows8's stickerhax and Brionjv's Paper Mario SS Save Editor.
 
-**Art and sound:** game icons, titles, character art, the Triforce and the achievement pictures (made from each game's own art) belong to Nintendo. The logo, the app's icon, its 3D HOME Menu banner and banner sound, and the app's sound effects were made for this project.
+**Art and sound:** game icons, titles, character art, the Triforce and the achievement pictures (made from each game's own art) belong to Nintendo. The logo, the app's icon, its 3D HOME Menu banner and banner sound, and the app's sound effects were made for this project. For Paper Mario: Sticker Star, a few sprites were ripped by DogToon64 and Fawfulthegreat64 (The Spriters Resource).
 
 ## License
 
 GPLv3; see [LICENSE](LICENSE). Bundled third-party code keeps its own license.
 
-This is an unofficial fan project, not affiliated with or endorsed by Nintendo or RetroAchievements. Unlocks stay on your SD card and don't appear on a RetroAchievements profile. Nintendo 3DS, The Legend of Zelda, Ocarina of Time, Mario Kart and New Super Mario Bros. are trademarks of Nintendo.
+This is an unofficial fan project, not affiliated with or endorsed by Nintendo or RetroAchievements. Unlocks stay on your SD card and don't appear on a RetroAchievements profile. Nintendo 3DS, The Legend of Zelda, Ocarina of Time, Mario Kart, New Super Mario Bros. and Paper Mario are trademarks of Nintendo.
 
 ## AI Disclaimer
 
